@@ -1,0 +1,33 @@
+"""
+Class : a plan or design to create an object.
+eg: 
+    name = "abi"
+    => here name is an object of class string.
+
+A class have attributes and methods.
+
+str()
+=>python defined class.
+
+string is immutable : cannot change a string once an object is defined
+
+
+class str() methods:
+    def lower(self) 
+    def upper(self)
+    def capitalize(self)
+    def casefold(self)
+    def isalpha(self)
+    def isdigit(self)
+    def isalnum(self)
+    def index(self,substr) returns index of first occurance of the substr, return error if substr not in the string
+    def find(self,substr) returns index of first occurance of the substr , return -1 if substr not in the string
+    def rfind(self,substr) returns index from the last position of the text. 
+    def count(self,substr) returns no of occurance of the substr in the text.
+    def strip(self) used to remove 
+    
+"""
+
+
+
+

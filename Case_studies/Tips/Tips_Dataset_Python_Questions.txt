@@ -1,0 +1,73 @@
+TIPS DATASET ANALYSIS QUESTIONS (PYTHON ONLY)
+
+BEGINNER LEVEL
+1. Count the total number of records.
+2. Display all unique days.
+3. Count the number of males and females.
+4. Count the number of smokers and non-smokers.
+5. Count the number of lunch and dinner records.
+6. Calculate the total bill amount.
+7. Calculate the total tip amount.
+8. Find the average bill amount.
+9. Find the average tip amount.
+10. Find the largest bill amount.
+
+INTERMEDIATE LEVEL
+11. Find the smallest bill amount.
+12. Find the customer who paid the highest tip.
+13. Find the customer who paid the lowest tip.
+14. Calculate the average bill for males.
+15. Calculate the average bill for females.
+16. Calculate the average tip for males.
+17. Calculate the average tip for females.
+18. Count customers for each day.
+19. Count customers for each meal time.
+20. Find the day with the highest number of customers.
+
+DICTIONARY PRACTICE
+21. Count records day-wise.
+22. Count records gender-wise.
+23. Count records smoker-wise.
+24. Count records time-wise.
+25. Calculate total bill collected each day.
+26. Calculate total tips collected each day.
+27. Calculate total bill collected by males and females.
+28. Calculate total tips collected by males and females.
+29. Calculate total bill collected from smokers and non-smokers.
+30. Calculate total tips collected from smokers and non-smokers.
+
+FILTERING PRACTICE
+31. Display all records where bill amount is greater than 20.
+32. Display all records where tip amount is greater than 3.
+33. Display all smoker records.
+34. Display all non-smoker records.
+35. Display all female customer records.
+36. Display all male customer records.
+37. Display all Sunday records.
+38. Display all Dinner records.
+39. Display all records where group size is greater than 3.
+40. Display all records where bill is above average.
+
+ADVANCED LEVEL
+41. Find the day with the highest total sales.
+42. Find the day with the highest average tip.
+43. Find the gender that gives more tips on average.
+44. Find whether smokers tip more than non-smokers.
+45. Find the average bill amount for each day.
+46. Find the average tip amount for each day.
+47. Find the average bill amount for each meal time.
+48. Find the average tip amount for each meal time.
+49. Find the largest group size.
+50. Find the average group size.
+
+CHALLENGE QUESTIONS
+51. Calculate tip percentage for every record.
+52. Find the customer with the highest tip percentage.
+53. Find the customer with the lowest tip percentage.
+54. Find the day with the highest average tip percentage.
+55. Compare Lunch vs Dinner average tips.
+56. Compare Male vs Female average tip percentage.
+57. Compare Smoker vs Non-Smoker average tip percentage.
+58. Generate a complete summary report.
+59. Create functions for each analysis.
+60. Create a menu-driven Tips Dataset Analysis Program.
